@@ -1,0 +1,10 @@
+com.android.chrome
+org.mozilla.firefox
+com.brave.browser
+com.opera.browser
+com.microsoft.emmx
+com.sec.android.app.sbrowser
+com.UCMobile.intl
+com.heytap.browser
+com.duckduckgo.mobile.android
+net.mantra88
